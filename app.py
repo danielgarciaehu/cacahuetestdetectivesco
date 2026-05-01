@@ -25,37 +25,15 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-# CSS personalizado: estética ciberseguridad
+# CSS mínimo: colores de alerta y bloque narrativo
 st.markdown(
     """
     <style>
-    /* Fondo y tipografía base */
-    .stApp { background-color: #0D0D14; }
-    h1, h2, h3 { color: #00D4AA; letter-spacing: 0.04em; }
-
-    /* Tarjetas de métricas */
-    div[data-testid="metric-container"] {
-        background: #1A1A2E;
-        border: 1px solid #00D4AA33;
-        border-radius: 8px;
-        padding: 12px 16px;
-    }
-    div[data-testid="metric-container"] label {
-        color: #00D4AA !important;
-        font-size: 0.75rem;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-    }
-    div[data-testid="stMetricValue"] {
-        color: #E0E0E0 !important;
-        font-size: 1.8rem !important;
-    }
-
     /* Alertas de riesgo */
     .risk-critical { color: #FF4B4B; font-weight: bold; }
     .risk-high     { color: #FFA500; font-weight: bold; }
     .risk-medium   { color: #FFD700; }
-    .risk-low      { color: #00D4AA; }
+    .risk-low      { color: #00AA88; }
 
     /* Bloques de código / narrativa */
     .detective-report {
